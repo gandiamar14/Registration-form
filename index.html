@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reg.Form</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form
+      style="width: 420px"
+      action="/html,css/day9 Reges  form/URL  FOLDER/response index.html"
+    >
+      <fieldset>
+        <legend style="color: green">Personsl Details</legend>
+        <table>
+          <tr>
+            <td><lable for="first name">First Name</lable></td>
+            <td>
+              <input
+                name="fname"
+                type="text"
+                placeholder="Amar"
+                maxlength="25"
+                minlength="2"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><lable for="sn">Surname</lable> <br /></td>
+            <td>
+              <input
+                name="sname"
+                type="text"
+                placeholder="Eg:Gandi"
+                maxlength="25"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><lable for="mobnum">Mobile Number</lable> <br /></td>
+            <td>
+              <input name="mobnum" type="mobnum" placeholder="+917273837388" />
+            </td>
+          </tr>
+          <tr>
+            <td><lable for="email">Email</lable> <br /></td>
+            <td>
+              <input
+                name="email"
+                type="email"
+                placeholder="hsgdg@gmail.com"
+                required
+              />
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><lable for="pass">Password</lable> <br /></td>
+            <td>
+              <input
+                name="pass"
+                type="password"
+                placeholder="include  atleast 1UC 1LC"
+                required
+              />
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><lable for="C P">Conform Password</lable> <br /></td>
+            <td><input type="password" /> <br /></td>
+          </tr>
+          <tr>
+            <td><lable for="DOB">DOB</lable> <br /></td>
+            <td><input name="DOB" type="date" /> <br /><br /></td>
+          </tr>
+          <tr>
+            <td><lable for="gender">Gender</lable></td>
+            <td>
+              <input name="gender" type="radio" value="Male" />
+              <lable>Male</lable>
+
+              <input name="gender" type="radio" value="Female" />
+              <lable>Female</lable>
+
+              <input name="gender" type="radio" value="Custom" />
+              <lable>Custom</lable>
+            </td>
+          </tr>
+          <tr>
+            <td><lable for="Select country">Select Country</lable></td>
+            <td>
+              <select>
+                <option value="">-----Select Country-----</option>
+                <option value="">INDIA</option>
+                <option value="">USA</option>
+                <option value="">UK</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><lable for="pic">Upload Picture </lable></td>
+            <td><input type="file" multiple /> <br /></td>
+          </tr>
+        </table>
+        <input type="Reset" Reset />
+      </fieldset>
+
+      <fieldset>
+        <legend>Course Details</legend>
+        <lable for="Select course">Select Course</lable>
+        <br />
+        <select>
+          <option value="">-----Select Course----</option>
+          <option value="Python Full Stack DEveloper">
+            Python Full Stack DEveloper
+          </option>
+          <option value="Java Full Stack DEveloper">
+            Java Full Stack DEveloper
+          </option>
+          <option value="Devops">Devops</option>
+          <br />
+          <br />
+        </select>
+        <br />
+
+        <lable for="Delivery Mode" name="Delivery Mode">Delivery Mode</lable>
+
+        <input type="radio" name="Delivery Mode" id="Delivery Mode" />
+        <lable for="online">ONLINE</lable>
+
+        <input type="radio" name="Delivery Mode" id="Delivery Mode" />
+        <lable for="online" name="Delivery Mode">OFFLINE</lable>
+        <br />
+        <label>Comment</label> <br />
+        <textarea
+          style="resize: none"
+          rows="2"
+          cols="50"
+          name="Comment"
+        ></textarea>
+        <br />
+        <input type="submit" submit />
+      </fieldset>
+    </form>
+  </body>
+</html>
